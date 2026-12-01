@@ -24,7 +24,7 @@ jobs:
 
       # O GitHub desliga tarefas agendadas de repositórios parados há 60 dias.
       # Registrar o horário mantém o repositório "ativo".
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Registrar o despertar
         run: |
           date -u +"%Y-%m-%dT%H:%M:%SZ" > ultimo-despertar.txt
